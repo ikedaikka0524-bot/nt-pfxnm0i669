@@ -1,0 +1,11 @@
+# 自分だけのデータ（公開しない）
+ネタ帳.json
+設定.json
+設定.json.tmp
+ネタ帳.json.tmp
+cache/
+レポート/
+site/
+docs/
+__pycache__/
+*.tmp
